@@ -1,12 +1,12 @@
 # Our Members by WOWProjects
-Contributors: XicoOfficial, wowprojectsco
-Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XKF74JDZ5HFWW
-Tags: members, company members, member category, widget, organization members, merbership,
-Requires at least: 3.8
-Tested up to: 4.6
-Stable tag: 1.0.0
-License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+- Contributors: XicoOfficial, wowprojectsco
+- Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XKF74JDZ5HFWW.
+- Tags: members, company members, member category, widget, organization members, merbership,
+- Requires at least: 3.8
+- Tested up to: 4.6
+- Stable tag: 1.0.0
+- License: GPLv2 or later
+- License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 This plugin registers the 'member' post type, it let's you manage your company member profiles.
 
