@@ -1,4 +1,4 @@
-=== # Our Members by WOWProjects ===
+# Our Members by WOWProjects
 Contributors: XicoOfficial, wowprojectsco
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XKF74JDZ5HFWW
 Tags: members, company members, member category, widget, organization members, merbership,
@@ -10,22 +10,22 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 This plugin registers the 'member' post type, it let's you manage your company member profiles.
 
-== Description ==
+## Description 
 
-= Organization Members Management =
+### Organization Members Management 
 
 "Our Members by WOWProjects" is a clean and easy-to-use organization members management system for WordPress. Load in your members and display them on a page as posts, with their own categories.
 
-= Support =
+### Support
 
 Looking for a helping hand? [View plugin documentation](https://github.com/WOWProjectsco/wp-our-members/wiki/).
 
-= Get Involved =
+### Get Involved
 
 Looking to contribute code to this plugin? Go ahead and [fork the repository over at GitHub](https://github.com/WOWProjectsco/wp-our-members).
 (submit pull requests to the latest "release-" tag)
 
-== Usage ==
+### Usage
 
 To display your organization members via a theme or a custom plugin, please use the following code:
 
@@ -39,7 +39,7 @@ Define the loop based on arguments
  Display the contents
 
 
-== Usage Examples ==
+### Usage Examples
 
 `<?php
 $args = array('post_type' => 'members');
@@ -53,7 +53,7 @@ while ( $loop->have_posts() ) : $loop->the_post();
 </div>
 <?php endwhile;?>`
 
-== Installation ==
+### Installation
 
 Installing "Our Members by WOWProjects" can be done either by searching for "Our Members by WOWProjects" via the "Plugins > Add New" screen in your WordPress dashboard, or by using the following steps:
 
@@ -61,18 +61,18 @@ Installing "Our Members by WOWProjects" can be done either by searching for "Our
 1. Upload the ZIP file through the "Plugins > Add New > Upload" screen in your WordPress dashboard.
 1. Activate the plugin through the 'Plugins' menu in WordPress
 
-== Frequently Asked Questions ==
+### Frequently Asked Questions
 
-= The plugin looks unstyled when I activate it. Why is this? =
+#### The plugin looks unstyled when I activate it. Why is this?
 
 "Our Members by WOWProjects" is a lean plugin that aims to keep it's purpose as clean and clear as possible. Thus, we don't load any preset CSS styling, to allow full control over the styling within your theme or child theme.
 You can add a basic styling by coping and pasting the following code into your style.css on your theme. [css code](https://gist.github.com/xicoofficial/787efa55ca947fa2a51bad19b01bf89d).
 
-= How do I contribute? =
+## How do I contribute?
 
 We encourage everyone to contribute their ideas, thoughts and code snippets. This can be done by forking the [repository over at GitHub](https://github.com/WOWProjectsco/wp-our-members).
 
-== Screenshots ==
+### Screenshots
 
 1. The organization member management screen within the WordPress admin.
 
@@ -80,9 +80,9 @@ We encourage everyone to contribute their ideas, thoughts and code snippets. Thi
 
 3. The organization members posted.
 
-== Changelog ==
+### Changelog
 
-== Upgrade Notice ==
+### Upgrade Notice
 
-= 1.0.0 =
+#### 1.0.0
 * Initial release. Yeah!
